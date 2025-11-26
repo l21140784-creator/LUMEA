@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMEA | Centro de Rehabilitación</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" type="icon/icon" href="resources/favicon.ico">
+</head>
+
+<body>
+
+    <header id="main-header">
+        <nav class="navbar">
+            <div class="logo-container">
+                <a href="#hero"><img src="resources/logo.png" alt="Lumea Logo" class="logo"></a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#valores">Valores</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#equipo">Equipo</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#ubicacion" class="btn-nav">Ubicación</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="video-overlay"></div>
+            <video autoplay muted loop id="hero-video">
+                <source src="resources/videoLumea.mp4" type="video/mp4">
+                Tu navegador no soporta video HTML5.
+            </video>
+
+            <div class="hero-content">
+                <h1 class="hero-title">Recupera el control,<br><em>recupera tu vida.</em></h1>
+                <p class="hero-description">
+                    Rehabilitación integral y humana especializada en ludopatía.
+                    Un nuevo comienzo fundamentado en el respeto y la tecnología.
+                </p>
+                <a href="#contacto" class="btn-primary">Agendar Cita Ahora</a>
+            </div>
+        </section>
+
+        <section id="nosotros" class="split-section">
+            <div class="split-blue-bg">
+                <div class="sticky-content">
+                    <span class="icon-deco">✦</span>
+                    <h2>Nosotros</h2>
+                    <p>
+                        <i><b>LUMEA Centro de Rehabilitación, S.A. de C.V.</b></i> somos una institución líder, dedicada
+                        a
+                        ofrecer una
+                        rehabilitación integral, humana y especializada para individuos y familias que enfrentan la
+                        ludopatía
+                        o adicción al juego. Fundados en Querétaro, nuestra convicción es clara: la recuperación debe
+                        ser
+                        profesional, accesible y fundamentada en el respeto. Combinamos la calidez en el trato con la
+                        eficiencia de la tecnología de vanguardia para garantizar el éxito.
+                    </p>
+                    <br>
+                    <h2>Nuestra inspiración</h2>
+                    <p>
+                        LUMEA nació de una profunda necesidad personal. La experiencia del aislamiento y el trato
+                        inadecuado en instituciones tradicionales nos impulsó a crear algo diferente.
+                    </p>
+                    <br>
+                    <a href="#historia" class="link-light">Leer historia completa →</a>
+                </div>
+            </div>
+
+            <div class="split-cards-container">
+                <div class="info-card">
+                    <div class="card-image" style="background-image: url('resources/apoyoGrupal.jpg');">
+                    </div>
+                    <div class="card-text">
+                        <h3>Nuestra Misión</h3>
+                        <p>Brindar un apoyo profesional y comprensivo a la población mexicana afectada por la ludopatía.
+                            Nuestro compromiso es ofrecer orientación psicológica experta, talleres de prevención
+                            efectivos
+                            y, lo más importante, un entorno seguro de acompañamiento que extienda su soporte al
+                            paciente
+                            y a su núcleo familiar.</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-image" style="background-image: url('resources/mexico.jpg');">
+                    </div>
+                    <div class="card-text">
+                        <h3>Nuestra Visión</h3>
+                        <p>Consolidarnos como el centro de referencia nacional y la solución más confiable
+                            para la superación de la adicción al juego. Buscamos ser reconocidos por la
+                            solidez de nuestros resultados, nuestra estricta ética profesional y un enfoque
+                            que siempre prioriza la dignidad y el bienestar humano de cada individuo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="valores" class="content-section">
+            <h4 class="sub-heading">Nuestra Filosofía</h4>
+            <h2 class="section-heading">Pilares de <em>Nuestro Servicio</em></h2>
+
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <div class="carousel-card value-card" data-index="0">
+                        <div class="card-icon">🤝</div>
+                        <h3>Solidaridad</h3>
+                        <p>Manifestamos un profundo compromiso social, extendiendo nuestro apoyo a la comunidad y a las
+                            familias que nos necesitan.</p>
+                    </div>
+                    <div class="carousel-card value-card" data-index="1">
+                        <div class="card-icon">🛡️</div>
+                        <h3>Compromiso</h3>
+                        <p>Garantizamos una dedicación total a la excelencia en la calidad de nuestro servicio y a la
+                            más alta ética profesional en cada intervención.</p>
+                    </div>
+                    <div class="carousel-card value-card" data-index="2">
+                        <div class="card-icon">⚖️</div>
+                        <h3>Legitimidad</h3>
+                        <p>Aseguramos la operación bajo la totalidad de la normativa legal y las regulaciones sanitarias
+                            vigentes.</p>
+                    </div>
+                    <div class="carousel-card value-card" data-index="3">
+                        <div class="card-icon">💙</div>
+                        <h3>Respeto</h3>
+                        <p>Nuestro principio fundamental es el trato digno, la no discriminación y la garantía de una
+                            estricta confidencialidad.</p>
+                    </div>
+                    <div class="carousel-card value-card" data-index="4">
+                        <div class="card-icon">🎯</div>
+                        <h3>Disciplina</h3>
+                        <p>Creemos firmemente que la consistencia es la clave del éxito en la recuperación.
+                            <br>
+                            <br>
+                            <i>"Cualquier persona que sea consistente puede lograr ganar en la vida".</i>
+                        </p>
+                    </div>
+                </div>
+                <button class="carousel-button prev" aria-label="Anterior">❮</button>
+                <button class="carousel-button next" aria-label="Siguiente">❯</button>
+            </div>
+        </section>
+
+        <section id="servicios" class="content-section centered-text">
+            <h4 class="sub-heading">Lo que ofrecemos</h4>
+            <h2 class="section-heading">Nuestros Servicios <em>Integrales</em></h2>
+
+            <div class="services-grid-modern">
+                <div class="service-item">
+                    <div class="srv-img-box">
+                        <img src="resources/rehab.jpg" alt="Rehabilitación">
+                    </div>
+                    <h3>Rehabilitación Integral</h3>
+                    <p>Nuestro servicio principal ambulatorio, diseñado meticulosamente para la rehabilitación completa
+                        y sostenida de personas con dependencia al juego.</p>
+                    <span class="dot-indicator"></span>
+                </div>
+
+                <div class="service-item">
+                    <div class="srv-img-box">
+                        <img src="resources/appLumea.png" alt="App Lumea">
+                    </div>
+                    <h3>Lumea App</h3>
+                    <p>Nuestra herramienta tecnológica exclusiva, que ofrece seguimiento personalizado 24/7, ejercicios
+                        de autocontrol y alertas en tiempo real en los momentos de mayor impulso o riesgo.</p>
+                    <span class="dot-indicator"></span>
+                </div>
+
+                <div class="service-item">
+                    <div class="srv-img-box">
+                        <img src="resources/finanzas.jpg" alt="Finanzas">
+                    </div>
+                    <h3>Reeducación Financiera</h3>
+                    <p>Talleres cruciales enfocados en el manejo profesional de deudas y la educación financiera,
+                        abordando las complejas consecuencias económicas de la ludopatía.</p>
+                    <br>
+                    <span class="dot-indicator"></span>
+                </div>
+                <div class="service-item">
+                    <div class="srv-img-box">
+                        <img src="resources/gruposApoyo.jpg" alt="Grupos de Apoyo">
+                    </div>
+                    <h3>Grupos de Apoyo</h3>
+                    <p>Espacios confidenciales y seguros dedicados al acompañamiento, la comprensión y la orientación de
+                        los seres queridos del paciente, promoviendo la sanación integral.</p>
+                    <span class="dot-indicator"></span>
+                </div>
+                <div class="service-item">
+                    <div class="srv-img-box">
+                        <img src="resources/terapia.jpg" alt="Terapia">
+                    </div>
+                    <h3>Terapia Psicológica Especializada</h3>
+                    <p>Sesiones de terapia individual y grupal, dirigidas por un equipo multidisciplinario experto en el
+                        tratamiento avanzado de adicciones conductuales.</p>
+                    <span class="dot-indicator"></span>
+                </div>
+                <div class="service-item">
+                    <div class="srv-img-box">
+                        <img src="resources/atencion.jpg" alt="Atención">
+                    </div>
+                    <h3>Atención Continua Personalizada</h3>
+                    <p>Mantenemos una comunicación constante y planes de seguimiento post-tratamiento para asegurar una
+                        transición exitosa a la vida cotidiana.</p>
+                    <span class="dot-indicator"></span>
+                </div>
+        </section>
+
+        <section class="quote-section">
+            <div class="quote-content">
+                <h2>"La recuperación debe ser profesional, accesible y fundamentada en el respeto."</h2>
+                <div class="stars" style="color: var(--accent-gold);">★★★★★</div>
+                <p>- Filosofía LUMEA</p>
+            </div>
+        </section>
+
+        <section id="equipo" class="content-section">
+            <h4 class="sub-heading">Nuestro Talento</h4>
+            <h2 class="section-heading">Liderazgo y Dirección</h2>
+
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <div class="carousel-card team-member" data-index="0">
+                        <img src="resources/team1.jpeg"
+                            onerror="this.src='https://randomuser.me/api/portraits/men/32.jpg'" alt="Diego Mendoza"
+                            class="team-photo">
+                        <h3>Diego Mendoza Arias</h3>
+                        <p class="role">Director General</p>
+                        <p class="desc">Responsable de la visión estratégica, toma de decisiones clave
+                            y del liderazgo inspirador para alinear al equipo con nuestra misión.</p>
+                    </div>
+                    <div class="carousel-card team-member" data-index="1">
+                        <img src="resources/team2.png"
+                            onerror="this.src='https://randomuser.me/api/portraits/men/45.jpg'" alt="Jesús Osiel"
+                            class="team-photo">
+                        <h3>Jesús Osiel González López</h3>
+                        <p class="role">Director Financiero</p>
+                        <p class="desc">Custodio del manejo transparente de finanzas, presupuestos, ingresos y la
+                            optimización de los recursos institucionales.</p>
+                    </div>
+                    <div class="carousel-card team-member" data-index="2">
+                        <img src="resources/team3.jpeg"
+                            onerror="this.src='https://randomuser.me/api/portraits/men/22.jpg'" alt="Efrén Camilo"
+                            class="team-photo">
+                        <h3>Efrén Camilo Jiménez Suárez</h3>
+                        <p class="role">Director de Innovación</p>
+                        <p class="desc">Líder del desarrollo tecnológico, incluyendo la Lumea App, videoconferencias
+                            seguras y las herramientas digitales de apoyo clínico.</p>
+                    </div>
+                    <div class="carousel-card team-member" data-index="3">
+                        <img src="resources/team4.jpg"
+                            onerror="this.src='https://randomuser.me/api/portraits/men/11.jpg'" alt="Diego Fabián"
+                            class="team-photo">
+                        <h3>Diego Fabián Rubio de Dios</h3>
+                        <p class="role">Director de Operaciones</p>
+                        <p class="desc">Coordina la ejecución de las terapias, gestiona al personal clínico y supervisa
+                            toda la operación diaria del centro.</p>
+                    </div>
+                    <div class="carousel-card team-member" data-index="4">
+                        <img src="resources/team5.jpg"
+                            onerror="this.src='https://randomuser.me/api/portraits/men/55.jpg'" alt="Brandon Murillo"
+                            class="team-photo">
+                        <h3>Brandon Emmanuel Murillo Andrade</h3>
+                        <p class="role">Director de Marketing</p>
+                        <p class="desc">Director de Marketing. Responsable de la estrategia de comunicación, campañas de
+                            sensibilización, atracción de pacientes y alianzas estratégicas.</p>
+                    </div>
+                </div>
+                <button class="carousel-button prev" aria-label="Anterior">❮</button>
+                <button class="carousel-button next" aria-label="Siguiente">❯</button>
+            </div>
+        </section>
+
+        <section id="ubicacion" class="content-section centered-text">
+            <h4 class="sub-heading">Visítanos</h4>
+            <h2 class="section-heading">Nuestra Sede</h2>
+            <p style="margin-bottom: 2rem;">Av. Constituyentes, Col. Centro Sur, Querétaro, Qro.</p>
+
+            <div class="map-placeholder">
+                <iframe
+                    src="https://maps.google.com/maps?q=Av.+Constituyentes,+Centro+Sur,+Queretaro&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    width="100%" height="450"
+                    style="border:0; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);" allowfullscreen=""
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </section>
+
+        <section id="contacto" class="cta-footer">
+            <div class="cta-overlay"></div>
+            <div class="cta-content">
+                <h2>Agenda una cita con nosotros</h2>
+                <p>Tu primer contacto es confidencial. Estamos para escucharte.</p>
+                <br>
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <strong>Teléfono</strong>
+                        <p>(442) 987 6543</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Email</strong>
+                        <p>contacto@lumearehabilitacion.mx</p>
+                    </div>
+                </div>
+                <form class="modern-form">
+                    <input type="text" placeholder="Nombre" required>
+                    <input type="email" placeholder="Correo Electrónico" required>
+                    <button type="submit" class="btn-white">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div class="floating-social-button" id="floatingSocial">
+        <div class="main-fab">💬</div>
+        <div class="social-links-container">
+            <a href="https://wa.me/4461002537" target="_blank" class="social-fab whatsapp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://www.facebook.com/milocamilo.jimenez" target="_blank" class="social-fab facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/efren_cjs" target="_blank" class="social-fab instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://x.com/CjsEfren" target="_blank" class="social-fab twitter">
+                <i class="fab fa-twitter"></i>
+            </a>
+        </div>
+    </div>
+
+    <footer style="align-items: center;">
+        <p>
+            LUMEA® es una Marca Registrada ante el Instituto Mexicano de la Propiedad Industrial (IMPI).
+            <br>
+            Toda la información y datos clínicos son manejados bajo estricta confidencialidad, en cumplimiento de la Ley
+            Federal de Protección de Datos Personales en Posesión de Particulares (LFPDPPP).
+            <br>
+            © 2025 Centro de rehabilitación Lumea, S.A. de C.V.
+            <br>
+            <a href="#">Aviso de Privacidad</a> | <a href="#">Terminos y Condiciones</a>
+        </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        window.addEventListener('scroll', function () {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        window.addEventListener('scroll', function () {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+
+</html>

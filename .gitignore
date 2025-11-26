@@ -1,0 +1,11 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de caché/dependencias comunes
+/node_modules
+/temp
+
+# Archivos muy pesados que no son código (opcional)
+# Si tu video Hero es muy grande y no cambia:
+# resources/videoLumea.mp4
